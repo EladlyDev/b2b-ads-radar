@@ -89,7 +89,7 @@ def page(path: str, title: str, desc: str, body: str) -> None:
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{url}">
 <style>{CSS}</style></head><body><main>{body}
 <footer>Independent listing for research and inspiration, not affiliated with LinkedIn or the advertisers shown. Ad texts are quoted from LinkedIn's public <a href="https://www.linkedin.com/ad-library/" rel="nofollow">Ad Library</a> and belong to their advertisers; each ad links to its official library page.
-Updated daily with <a href="{ACTOR}">LinkedIn Ad Library Monitor</a> on Apify, by <a href="https://apify.com/eladlydev">EladlyDev</a>. See also: <a href="https://eladlydev.github.io/ai-jobs-radar/">AI Jobs Radar</a> and <a href="https://eladlydev.github.io/events-radar/">AI &amp; Tech Events Radar</a>.</footer></main></body></html>"""
+Updated daily with <a href="{ACTOR}">LinkedIn Ad Library Monitor</a> on Apify, by <a href="https://apify.com/eladlydev">EladlyDev</a>. See also: <a href="https://eladlydev.github.io/ai-jobs-radar/">AI Jobs Radar</a> and <a href="https://eladlydev.github.io/events-radar/">AI &amp; Tech Events Radar</a>. Also: <a href="https://eladlydev.github.io/shopify-app-radar/">Shopify App Radar</a>, ratings and complaints of popular Shopify apps.</footer></main></body></html>"""
     f = OUT / path / 'index.html'
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(doc, encoding='utf-8')
