@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eladlydev.github.io/b2b-ads-radar/sitemap.xml
